@@ -1,0 +1,292 @@
+[
+  {
+    "name": "mage-translation-storage",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/admin/admin/index/index/key/29dadb6e2232354d86873798e9edc6e870cbb103815d9130ae40fd3b779ca989",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mage-translation-file-version",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/admin/admin/index/index/key/29dadb6e2232354d86873798e9edc6e870cbb103815d9130ae40fd3b779ca989",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mage-translation-storage",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/admin/admin/index/index/key/a99f62c682096746e7c60ae87591106dec938a027eb6431339011cb5ad453964",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mage-translation-file-version",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/admin/admin/index/index/key/a99f62c682096746e7c60ae87591106dec938a027eb6431339011cb5ad453964",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mage-banners-cache-storage",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/customer/account/create",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mage-banners-cache-storage",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/checkout/cart",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "admin",
+    "value": "et9pcb6ktlsg30o3cu4ld1h2l3",
+    "domain": ".magento2-demo.magebit.com",
+    "path": "/admin",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expiry": 1774805767
+  },
+  {
+    "name": "form_key",
+    "value": "2J780n8lVMLntCAY",
+    "domain": ".magento2-demo.magebit.com",
+    "path": "/admin",
+    "secure": true,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774805767
+  },
+  {
+    "name": "_ga",
+    "value": "GA1.2.1944801713.1774767607",
+    "domain": ".magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1809364866
+  },
+  {
+    "name": "_gid",
+    "value": "GA1.2.345553030.1774767607",
+    "domain": ".magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774891266
+  },
+  {
+    "name": "mage-cache-storage",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774854007
+  },
+  {
+    "name": "mage-cache-storage-section-invalidation",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774854007
+  },
+  {
+    "name": "mage-messages",
+    "value": "",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774891266
+  },
+  {
+    "name": "recently_viewed_product",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774854007
+  },
+  {
+    "name": "recently_viewed_product_previous",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774854007
+  },
+  {
+    "name": "recently_compared_product",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774854007
+  },
+  {
+    "name": "recently_compared_product_previous",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774854007
+  },
+  {
+    "name": "product_data_storage",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774854007
+  },
+  {
+    "name": "_ga_4VKS1TYG0D",
+    "value": "GS2.2.s1774767607$o1$g1$t1774768172$j60$l0$h0",
+    "domain": ".magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1809328172
+  },
+  {
+    "name": "cfzs_hubspot",
+    "value": "%7B%22DjYV_hssrc%22%3A%7B%22v%22%3A%221%22%7D%7D",
+    "domain": ".magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "form_key",
+    "value": "2J780n8lVMLntCAY",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "cf_clearance",
+    "value": "uF_ktvfCBCaJe_JYAeytwT9lhL10m1Nn2w.Xm_mDEEE-1774804566-1.2.1.1-Ogmx4E5eSIqL5i0SdgHS6jpXz7hKPCJb74yHP0xb9X5itLPV50FGA2DUDFDwAq_r6FDw5qJR63zOWN43wAwYdS3bUCQaxMk93sQDpVia2q2CMPsZblUPCwEv8TvOFhwQV7.BjgO1auulBny9wr0sNDbf1Sl02Qp9aOQd.JPypbHcmBXDpCQhGtEjRHLLp8LsHr9CAn_LQHnrOQRJM__ScRMHNOlxag11QSnk5zzxsKI",
+    "domain": ".magebit.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "None",
+    "expiry": 1806340566
+  },
+  {
+    "name": "__cf_bm",
+    "value": "lyS_xPncAiGzfylH9wYts4kMLiPE_CixFYcVbnStRMI-1774804568-1.0.1.1-l2b0Eoq3zQUxQASxAcsJeZxKfBlTcJpiszCfl6TmGfeR5WaFJXHHfBVroNrXTFu5J1asznqEMFwygcwUBC89y83pTXe0C39l0bBdAVzYZT0",
+    "domain": ".hubspot.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "None",
+    "expiry": 1774806368
+  },
+  {
+    "name": "_cfuvid",
+    "value": "MNR27TS3qEu5gqJwAwVGHgec3SnkisjfePeq8t4kzk0-1774804568618-0.0.1.1-604800000",
+    "domain": ".hubspot.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "None"
+  },
+  {
+    "name": "PHPSESSID",
+    "value": "sqivfa2a6qk6nvdccuneh5tlst",
+    "domain": ".magento2-demo.magebit.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": true,
+    "sameSite": "Lax",
+    "expiry": 1774808466
+  },
+  {
+    "name": "form_key",
+    "value": "2J780n8lVMLntCAY",
+    "domain": ".magento2-demo.magebit.com",
+    "path": "/",
+    "secure": true,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774808466
+  },
+  {
+    "name": "mage-banners-cache-storage",
+    "value": "%7B%7D",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "mage-cache-sessid",
+    "value": "true",
+    "domain": "magento2-demo.magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774891266
+  },
+  {
+    "name": "_gat",
+    "value": "1",
+    "domain": ".magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1774804926
+  },
+  {
+    "name": "cfz_hubspot",
+    "value": "%7B%22DjYV_hubspotutk%22%3A%7B%22v%22%3A%2226d58356ab164e67acca4ff57a971553%22%2C%22e%22%3A1806303601837%7D%2C%22DjYV_hstc%22%3A%7B%22v%22%3A%2290031879.26d58356ab164e67acca4ff57a971553.1774767601837.1774768171428.1774770309163.1%22%2C%22e%22%3A1806306309163%7D%2C%22DjYV_hssc%22%3A%7B%22v%22%3A%2290031879.12.1774767601837%22%2C%22e%22%3A1806340567786%7D%7D",
+    "domain": ".magebit.com",
+    "path": "/",
+    "secure": false,
+    "httpOnly": false,
+    "sameSite": "Lax",
+    "expiry": 1806340867
+  }
+]

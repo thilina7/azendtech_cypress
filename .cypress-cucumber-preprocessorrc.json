@@ -1,0 +1,7 @@
+{
+  "stepDefinitions": [
+    "src/steps/**/*.steps.ts"
+  ],
+  "filterSpecs": true,
+  "omitFiltered": true
+}

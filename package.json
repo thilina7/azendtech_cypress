@@ -1,0 +1,35 @@
+{
+  "name": "cypress_test",
+  "version": "1.0.0",
+  "description": "BDD test automation framework using Cypress, Cucumber, and TypeScript targeting Magento 2",
+  "scripts": {
+    "test": "cypress run",
+    "cy:run": "cypress run",
+    "cy:open": "cypress open",
+    "cy:run:tagged": "cypress run --env tags=\"$TAG\"",
+    "setup:cloudflare": "bash scripts/setup-cloudflare.sh"
+  },
+  "dependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^24.0.1",
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "cypress": "^15.13.0",
+    "esbuild": "^0.24.0",
+    "fast-check": "^3.23.2",
+    "typescript": "^5.7.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "cypress-real-events": "^1.15.0",
+    "playwright": "^1.58.2",
+    "ts-node": "^10.9.2"
+  },
+  "keywords": [
+    "cypress",
+    "cucumber",
+    "bdd",
+    "typescript",
+    "test-automation",
+    "magento2"
+  ],
+  "license": "MIT"
+}

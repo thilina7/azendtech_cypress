@@ -1,0 +1,8 @@
+node_modules/
+dist/
+reports/
+screenshots/
+cypress/screenshots/
+cypress/videos/
+.browser-data/
+*.js.map
